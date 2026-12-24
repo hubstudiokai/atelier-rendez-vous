@@ -4,6 +4,9 @@
   "private": true,
   "description": "A small web app for a workshop's appointments.",
   "type": "module",
+  "dependencies": {
+    "lodash": "4.17.15"
+  },
   "engines": {
     "node": ">=24"
   },
