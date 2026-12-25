@@ -19,7 +19,13 @@ const PAGE = `<!doctype html>
       <h1>Atelier du banc</h1>
       <p>Réparations de vélos, du mardi au samedi.</p>
     </main>
-    <footer></footer>
+    <footer id="direct">Le direct n’est pas ouvert</footer>
+    <script>
+      const said = document.getElementById('direct');
+      const direct = new WebSocket('wss://' + location.host + '/direct');
+      direct.onmessage = () => { said.textContent = 'Le direct est ouvert'; };
+      direct.onclose = () => { said.textContent = 'Le direct est coupé'; };
+    </script>
   </body>
 </html>
 `;
