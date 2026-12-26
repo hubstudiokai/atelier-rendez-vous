@@ -6,9 +6,10 @@
 import { createServer } from 'node:http';
 
 import { handle } from './src/app.js';
+import { live } from './src/live.js';
 
 const port = Number(process.env.PORT ?? 3000);
 
-createServer(handle).listen(port, '0.0.0.0', () => {
+live(createServer(handle)).listen(port, '0.0.0.0', () => {
   console.log(`Listening on http://localhost:${port}`);
 });
