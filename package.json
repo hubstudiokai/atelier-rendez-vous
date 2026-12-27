@@ -11,5 +11,8 @@
     "start": "node server.js",
     "test": "node --test",
     "lint": "node --check server.js && node --check src/app.js"
+  },
+  "dependencies": {
+    "ms": "^2.1.3"
   }
 }
