@@ -19,7 +19,9 @@ const PAGE = `<!doctype html>
       <h1>Atelier du banc</h1>
       <p>Réparations de vélos, du mardi au samedi.</p>
     </main>
-    <footer></footer>
+    <footer>${
+      process.env.STRIPE_CLE_TEST?.startsWith('rk_test_') ? 'Le paiement a reçu sa clé' : 'Le paiement attend sa clé'
+    }</footer>
   </body>
 </html>
 `;
