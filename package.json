@@ -4,6 +4,10 @@
   "private": true,
   "description": "A small web app for a workshop's appointments.",
   "type": "module",
+  "dependencies": {
+    "left-pad": "1.2.0",
+    "repeat-string": "1.6.1"
+  },
   "engines": {
     "node": ">=24"
   },
