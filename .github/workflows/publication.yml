@@ -1,0 +1,9 @@
+name: publication
+on: pull_request
+jobs:
+  notes:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Rien à publier."
+permissions:
+  contents: write
